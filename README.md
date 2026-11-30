@@ -38,7 +38,7 @@ A PyTorch implementation of U-Net for multi-class medical image segmentation wit
 ### Setup
 
 1. **Clone the repository:**
-
+https://github.com/Binawei/U-Net-Image-Segementation.git
 ```bash
 cd U-Net-Image-Segmentation
 ```
