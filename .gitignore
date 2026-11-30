@@ -76,8 +76,10 @@ convert_to_nifti.py
 validate_nifti_alignment.py
 zip_predictions.ps1
 push_to_github.sh
-
+figure_assets/
 # Test files
 test_device.py
 image_testing.py
 png_data.zip
+run_probmap_generation.bat
+run_single_inference.bat
